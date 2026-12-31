@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Iconic Extra redesign</title>
+<meta name="claude:search" content="Website redesign concept for Iconic Extra, a UK internet radio station playing the 70s to today. Visitors see what is on air now, listen, browse the weekly schedule in UK or local time, write a song request, and find apps, presenters and sponsorship details. Violet and mint with a large illustrated boombox.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Unbounded:wght@600;800&display=swap">
+<style>
+:root{color-scheme:dark;--night:#140827;--deep:#22103f;--violet:#5a2bd8;--mint:#1ef0cc;--red:#e5124f;--soft:#d9cdf5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:#fff;font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+h1,h2,h3{font-family:Unbounded,Figtree,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,5vw,44px);font-weight:800}
+h3{font-size:18px;font-weight:600;line-height:1.25}
+p{margin:0;max-width:62ch}a{color:inherit}
+.w{max-width:1240px;margin:auto;padding-inline:20px}
+section{padding-block:clamp(56px,8vw,96px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 22px;border-radius:99px;border:0;background:var(--mint);color:var(--night);font:800 17px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn:hover{filter:brightness(1.1)}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+.note{background:var(--night);font-size:14px;text-align:center;padding:7px 16px;color:var(--soft)}
+header{position:sticky;top:0;z-index:5;background:var(--violet)}
+header .w{display:flex;align-items:center;gap:24px;min-height:64px}
+.logo{font:800 20px/1 Unbounded,sans-serif;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{color:var(--mint)}
+#menu{display:none;background:none;border:0;color:#fff;font:800 16px Figtree,sans-serif;min-height:44px;padding:0 4px;cursor:pointer}
+@media(max-width:820px){#menu{display:block}nav{display:none;position:absolute;inset:64px 0 auto;background:var(--violet);flex-direction:column;gap:0;padding:4px 20px 20px}nav.open{display:flex}nav a{font-size:20px;padding:12px 0}}
+</style>
+<div class="note">Unofficial redesign concept. Not the station’s live site.</div>
+<header><div class="w"><a class="logo" href="#top">Iconic Extra</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#schedule">Schedule</a><a href="#request">Requests</a><a href="#listen">Ways to listen</a><a href="#presenters">Presenters</a><a href="#support">Get involved</a></nav></div></header>
+
+<style>
+.hero{background:var(--violet);padding-block:clamp(24px,5vw,64px) 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px 48px;align-items:center}
+h1{font-size:clamp(29px,3.7vw,46px);font-weight:800}
+.hero p{font-size:19px;margin:16px 0 24px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.box{display:block;width:100%;height:auto;margin-bottom:-14px}
+.cone{animation:thump .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes thump{50%{transform:scale(1.05)}}
+.needle{animation:tune 16s ease-in-out infinite alternate}
+@keyframes tune{0%,8%{transform:translateX(0)}25%{transform:translateX(82px)}45%{transform:translateX(164px)}65%{transform:translateX(246px)}82%{transform:translateX(328px)}95%,100%{transform:translateX(425px)}}
+.air{background:var(--red)}
+.air .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 48px;padding-block:22px}
+.air b{display:block;font:600 21px/1.25 Unbounded,sans-serif}
+@media(max-width:820px){.hero .w,.air .w{grid-template-columns:minmax(0,1fr)}.air .w{gap:18px}}
+</style>
+<main id="top">
+<div class="hero"><div class="w"><div>
+<h1>The 70s to today’s charts, all day and all night</h1>
+<p>UK streaming radio with live presenters, open requests and a chat room that talks back.</p>
+<div class="acts"><a class="btn" data-play href="https://tunein.com/radio/Iconic-Extra-s306372/">Listen live</a><a class="btn line" href="#request">Request a song</a></div></div>
+<svg class="box" viewBox="0 0 640 440" role="img" aria-label="A boombox with its tuning dial sweeping from the 70s to today">
+<path d="M120 110V52q0-26 26-26h348q26 0 26 26v58" fill="none" stroke="#140827" stroke-width="22"/>
+<path d="M470 100 588 8" stroke="#d9cdf5" stroke-width="6" stroke-linecap="round"/><circle cx="588" cy="8" r="7" fill="#1ef0cc"/>
+<g fill="#e5124f"><rect x="170" y="78" width="44" height="26" rx="5"/><rect x="222" y="78" width="44" height="26" rx="5"/></g><g fill="#fff"><rect x="274" y="84" width="44" height="20" rx="5"/><rect x="326" y="78" width="44" height="26" rx="5"/></g>
+<rect x="20" y="98" width="600" height="342" rx="30" fill="#140827"/><rect x="34" y="112" width="572" height="328" rx="20" fill="#22103f"/>
+<rect x="56" y="130" width="528" height="78" rx="12" fill="#1ef0cc"/>
+<g font-family="Unbounded,sans-serif" font-weight="800" font-size="25" fill="#140827" text-anchor="middle"><text x="100" y="164">70s</text><text x="182" y="164">80s</text><text x="264" y="164">90s</text><text x="346" y="164">00s</text><text x="428" y="164">10s</text><text x="525" y="164">Today</text></g>
+<path d="M76 190H564" stroke="#140827" stroke-width="16" stroke-dasharray="3 9.1"/>
+<rect class="needle" x="97" y="134" width="6" height="70" rx="3" fill="#e5124f"/>
+<g id="spk"><circle cx="146" cy="324" r="94" fill="#140827"/><circle cx="146" cy="324" r="84" fill="#5a2bd8"/><g class="cone"><circle cx="146" cy="324" r="66" fill="#140827"/><circle cx="146" cy="324" r="50" fill="none" stroke="#5a2bd8" stroke-width="4"/><circle cx="146" cy="324" r="26" fill="#1ef0cc"/><path d="M130 316q6-10 18-11" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></g></g>
+<use href="#spk" x="348"/>
+<rect x="252" y="236" width="136" height="104" rx="10" fill="#140827"/><rect x="264" y="250" width="112" height="72" rx="7" fill="#fff"/><rect x="264" y="262" width="112" height="12" fill="#e5124f"/><rect x="280" y="282" width="80" height="28" rx="14" fill="#140827"/><circle cx="296" cy="296" r="8" fill="#fff"/><circle cx="344" cy="296" r="8" fill="#fff"/>
+<g stroke="#140827" stroke-width="8" stroke-linecap="round"><path d="M268 362v54M294 362v54M320 362v54M346 362v54M372 362v54"/></g><g fill="#fff"><rect x="258" y="374" width="20" height="12" rx="3"/><rect x="284" y="392" width="20" height="12" rx="3"/><rect x="310" y="368" width="20" height="12" rx="3"/><rect x="336" y="386" width="20" height="12" rx="3"/><rect x="362" y="378" width="20" height="12" rx="3"/></g>
+</svg></div></div>
+<div class="air" aria-live="polite"><div class="w"><div>On air now<b id="now">DJ Iconic</b><span id="nowt"></span></div><div>Next presenter show<b id="next">See the schedule</b><span id="nextt"></span></div></div></div>
+
+<style>
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.days button,.tz button{min-height:48px;border:0;border-radius:10px;background:var(--deep);color:#fff;font:600 16px Figtree,sans-serif;cursor:pointer;padding:0}
+.days [aria-pressed=true],.tz [aria-pressed=true]{background:var(--mint);color:var(--night)}
+.tz{display:flex;gap:6px}.tz button{padding:0 16px}
+#rows{list-style:none;margin:16px 0 0;padding:0}
+#rows li{display:grid;grid-template-columns:190px minmax(0,1fr) auto;gap:4px 20px;align-items:center;padding:14px 18px;border-bottom:1px solid #3b2563;color:var(--soft)}
+#rows .show{background:var(--violet);color:#fff;border:0;border-radius:12px;padding-block:24px;margin-block:6px}
+#rows .show strong{font:600 clamp(18px,2.6vw,25px)/1.2 Unbounded,sans-serif}
+#rows .live{box-shadow:inset 0 0 0 3px var(--mint);border-radius:12px}
+#rows time{font-variant-numeric:tabular-nums;font-weight:600}
+.small{font-size:15px;color:var(--soft);margin-top:18px}
+@media(max-width:620px){#rows li{grid-template-columns:minmax(0,1fr) auto}#rows time{grid-column:1/-1}}
+</style>
+<section id="schedule"><div class="w"><div class="top"><h2>This week on air</h2><div class="tz" role="group" aria-label="Time zone"><button id="tz-uk" aria-pressed="true">UK time</button><button id="tz-me" aria-pressed="false">My time</button></div></div>
+<div class="days" id="days" role="group" aria-label="Day"></div><ul id="rows"></ul>
+<p class="small">Between presenter shows, DJ Iconic keeps the variety mix running. Show times come from the station’s published schedule.</p></div></section>
+
+<style>
+.req{background:var(--mint);color:var(--night)}
+.req .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 64px}
+.num{font:800 clamp(28px,5vw,46px)/1.1 Unbounded,sans-serif;display:block;margin:4px 0 20px;text-decoration:none;white-space:nowrap}
+form{display:grid;gap:14px}label{font-weight:600;display:grid;gap:5px}
+input,textarea{font:17px Figtree,sans-serif;padding:12px 14px;border:2px solid var(--night);border-radius:10px;background:#fff;color:var(--night);width:100%}
+.req .btn{background:var(--night);color:#fff}.req .btn.line{background:none;color:var(--night)}.req :focus-visible{outline-color:var(--violet)}
+#out{background:#fff;border-radius:12px;padding:18px;display:grid;gap:14px}#out[hidden]{display:none}#msg{overflow-wrap:anywhere;font-weight:600}
+@media(max-width:820px){.req .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="req" id="request"><div class="w"><div><h2>Pick the next song</h2><p style="margin:16px 0 30px">Text the studio with a track or a shout out. Say who you are and where you’re listening.</p>
+Text the studio<a class="num" href="sms:+447441123023">07441 123 023</a>Or text “extra” and your message to<a class="num" href="sms:82228">82228</a></div>
+<form id="rf"><label>Your name<input id="rq-name" required autocomplete="given-name"></label><label>Where you’re listening<input id="rq-place" required></label><label>Song or shout out<textarea id="rq-song" rows="3" required></textarea></label><button class="btn">Write my text</button>
+<div id="out" hidden><span id="msg"></span><div class="acts"><a class="btn" id="sms" href="#request">Open in messages</a><button type="button" class="btn line" id="copy">Copy</button></div><span role="status" id="st">Nothing is sent until you send the text.</span></div></form></div></section>
+
+<style>
+.ways{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:32px 0}
+.ways a{background:var(--violet);border-radius:16px;padding:24px;text-decoration:none;display:flex;flex-direction:column;gap:12px;min-height:220px}
+.ways a:hover{background:#6b3cec}.ways svg{width:64px;height:64px;margin-bottom:auto}
+.more{display:flex;flex-wrap:wrap;gap:4px 24px}.more a{padding:10px 0;font-weight:600}
+@media(max-width:900px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:420px){.ways a{padding:18px;min-height:200px}.ways h3{font-size:16px}}
+</style>
+<section id="listen"><div class="w"><h2>Take it anywhere</h2><div class="ways">
+<a href="https://tunein.com/radio/Iconic-Extra-s306372/"><svg viewBox="0 0 64 64"><rect x="4" y="10" width="56" height="38" rx="5" fill="#140827"/><path d="M26 20v18l16-9z" fill="#1ef0cc"/><rect x="20" y="52" width="24" height="6" rx="3" fill="#fff"/></svg><h3>In your browser</h3><span>On TuneIn</span></a>
+<a href="https://play.google.com/store/apps/details?id=com.iconicextra.radioapp"><svg viewBox="0 0 64 64"><rect x="16" y="3" width="32" height="58" rx="6" fill="#140827"/><rect x="20" y="10" width="24" height="40" fill="#1ef0cc"/><path d="M27 38V26M32 42V20M37 36v-8" stroke="#140827" stroke-width="3"/></svg><h3>Android app</h3><span>On Google Play</span></a>
+<a href="https://apps.apple.com/us/app/radioline-radio-podcasts/id945478998"><svg viewBox="0 0 64 64"><path d="M10 40V32a22 22 0 0 1 44 0v8" fill="none" stroke="#140827" stroke-width="7"/><rect x="4" y="34" width="15" height="24" rx="6" fill="#1ef0cc"/><rect x="45" y="34" width="15" height="24" rx="6" fill="#1ef0cc"/></svg><h3>iPhone and iPad</h3><span>In the Radioline app</span></a>
+<a href="https://www.amazon.co.uk/dp/B0B18KFKL7/"><svg viewBox="0 0 64 64"><rect x="14" y="6" width="36" height="52" rx="12" fill="#140827"/><ellipse cx="32" cy="14" rx="14" ry="4" fill="#1ef0cc"/><path d="M22 28h20M22 36h20M22 44h20" stroke="#d9cdf5" stroke-width="3" stroke-dasharray="3 3"/></svg><h3>Smart speaker</h3><span>Alexa skill</span></a></div>
+<h3>Also playing on</h3><div class="more" id="more"></div></div></section>
+
+<style>
+.crew{background:var(--deep)}
+.crew ul{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.crew li{padding:20px 0;border-top:2px solid var(--violet)}
+.crew strong{display:block;font:800 clamp(22px,3.4vw,34px)/1.15 Unbounded,sans-serif;margin-bottom:4px}.crew span{color:var(--soft)}
+@media(max-width:700px){.crew ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="crew" id="presenters"><div class="w"><h2>The voices behind it</h2><ul id="crew"></ul></div></section>
+
+<style>
+.join{background:var(--violet)}.join .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 48px}
+.join h2{grid-column:1/-1}.join article{display:flex;flex-direction:column;align-items:flex-start;gap:14px}.join .btn{margin-top:auto}
+footer{padding:48px 0;color:var(--soft)}footer .more{margin-bottom:20px;color:#fff}
+@media(max-width:820px){.join .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="join" id="support"><div class="w"><h2>Be part of the station</h2>
+<article><h3>Present a show</h3><p>Got a proper microphone and a music collection? Tell the team what you’d play and which country you’d broadcast from.</p><a class="btn" href="https://www.iconicextra.com/become-a-dj/">Apply to present</a></article>
+<article><h3>Sponsor the station</h3><p>Choose from 15-minute advert slots, a 30-second jingle or live mentions from the DJs.</p><a class="btn" href="https://www.iconicextra.com/contacts/">Ask about sponsorship</a></article>
+<article><h3>Join the chat</h3><p>Talk to presenters and other listeners on Discord. If you’d like to help with running costs, <a href="https://www.paypal.com/donate/?hosted_button_id=Z3AJ883ANLSVS">donate by PayPal</a>.</p><a class="btn" href="https://discord.com/invite/uddgjpYdGF">Open Discord</a></article></div></section>
+</main>
+<footer><div class="w"><div class="more" id="foot"></div><p>Iconic Extra, UK streaming radio. Contact: contact@iconicextra.com</p></div></footer>
+
+<style>
+.bar{position:fixed;inset:auto 0 0;z-index:6;background:var(--night);border-top:2px solid var(--mint)}
+.bar .w{display:flex;align-items:center;gap:14px;min-height:70px}
+.bar div div{flex:1;line-height:1.3}.bar b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bar span{font-size:14px;color:var(--soft)}.bar .btn{min-width:112px;padding-inline:18px}
+</style>
+<div class="bar"><div class="w"><div><span>On air now</span><b id="bnow">DJ Iconic</b></div><a class="btn" data-play href="https://tunein.com/radio/Iconic-Extra-s306372/">Listen</a></div></div>
+
+<script>{
+// Paste the station's direct stream address here to play inside the page.
+const STREAM='';
+const $=i=>document.getElementById(i),D=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],L=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+// day (0 = Monday), start hour, end hour, show, genre. UK time.
+const S=[[0,14,16,'J.B In The Morning','Rock'],[0,20,22,'Reggae Beats With DJ Razzy','Reggae'],[1,16,18,'Drive Time With DJ Razzy','Variety'],[2,13,15,'J.B In The Morning','Rock'],[3,19,21,'What Could Possibly Go Wrong with Captain Chaos','Variety'],[4,13,15,'J.B In The Morning','Rock'],[4,18,20,'Weekend Kickoff With DJ Buggy',''],[5,19,21,'Night Shift With DJ Crasher','House'],[6,13,16,'Sunday Tunes With DJ Buggy',''],[6,16,19,'Totally 80’s With Tommy Champagne','80s'],[6,19,21,'Sing Along Sunday With Gaz B','']];
+const W=10080,clock=z=>{const p={};new Intl.DateTimeFormat('en-GB',{timeZone:z,weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value);return D.indexOf(p.weekday)*1440+ +p.hour*60+ +p.minute};
+let day=Math.floor(clock('Europe/London')/1440),mine=false;
+const off=()=>mine?(clock()-clock('Europe/London')+W)%W:0;
+const fmt=(m,base)=>{const t=(m+off()+W)%W,d=Math.floor(t/1440);return String(Math.floor(t%1440/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')+(base!==undefined&&d!==base?' '+D[d]:'')};
+const slots=d=>{const r=[];let h=0;for(const s of S.filter(s=>s[0]===d)){if(s[1]>h)r.push([d,h,s[1],'DJ Iconic','Variety',1]);r.push(s);h=s[2]}if(h<24)r.push([d,h,24,'DJ Iconic','Variety',1]);return r};
+function draw(){
+ const n=clock('Europe/London'),nd=Math.floor(n/1440),on=s=>n>=s[0]*1440+s[1]*60&&n<s[0]*1440+s[2]*60;
+ $('days').innerHTML=D.map((d,i)=>`<button data-d="${i}" aria-label="${L[i]}" aria-pressed="${i===day}">${d}</button>`).join('');
+ $('rows').innerHTML=slots(day).map(s=>{const a=s[0]*1440;return`<li class="${s[5]?'':'show'} ${on(s)?'live':''}"><time>${fmt(a+s[1]*60,day)} to ${fmt(a+s[2]*60,s[2]===24&&!mine?(day+1)%7:day)}</time><strong>${s[3]}</strong><span>${on(s)?'On air now':s[4]}</span></li>`}).join('');
+ const c=slots(nd).find(on),wait=s=>(s[0]*1440+s[1]*60-n+W)%W||W,x=[...S].sort((a,b)=>wait(a)-wait(b))[0],z=mine?'your time':'UK time';
+ $('now').textContent=$('bnow').textContent=c[3];$('nowt').textContent=`Until ${fmt(c[0]*1440+c[2]*60)} ${z}`;
+ $('next').textContent=x[3];const xm=x[0]*1440+x[1]*60;$('nextt').textContent=`${L[Math.floor((xm+off())%W/1440)]} ${fmt(xm)} ${z}`;
+ $('tz-uk').setAttribute('aria-pressed',!mine);$('tz-me').setAttribute('aria-pressed',mine)}
+$('days').onclick=e=>{const b=e.target.closest('button');if(b){day=+b.dataset.d;draw();$('days').children[day].focus()}};
+$('tz-uk').onclick=()=>{mine=false;draw()};$('tz-me').onclick=()=>{mine=true;draw()};
+draw();setInterval(()=>{if(!$('days').contains(document.activeElement))draw()},60000);
+const link=a=>`<a href="${a[1]}">${a[0]}</a>`;
+$('more').innerHTML=[['Radio Garden','http://radio.garden/listen/iconic-extra/vqVihx5B'],['Streema','http://streema.com/radios/play/Iconic_Extra'],['Online Radio Box','https://onlineradiobox.com/uk/iconicextra/?cs=uk.iconicextra&played=1'],['Deezer','https://www.deezer.com/search/iconic%20extra'],['RadioPlug','https://www.radioplug.co.uk/channel/iconic-extra'],['Raddio','https://raddio.net/333131-iconic-extra/'],['Streamfinder','https://streamfinder.com/streaming-radio/iconic-extra/74540/']].map(link).join('');
+const I='https://www.iconicextra.com/';
+$('foot').innerHTML=[['On demand',I+'catch-up/'],['Events',I+'events-archive/'],['Merchandise and news',I+'blog-elementor/'],['Contacts',I+'contacts/'],['Facebook','https://facebook.com/iconicextra1'],['Instagram','https://instagram.com/iconic_extra'],['TikTok','https://www.tiktok.com/@iconic_extra2018'],['X','https://twitter.com/iconicextra'],['Mixcloud','https://www.mixcloud.com/iconicextra/']].map(link).join('');
+$('crew').innerHTML=[['Popster','Management and DJ'],['Gillie B','Management'],['JB','J.B In The Morning: Monday, Wednesday, Friday'],['DJ Razzy','Reggae Beats on Monday, Drive Time on Tuesday'],['DJ Buggy','Weekend Kickoff on Friday, Sunday Tunes'],['Crasher','Night Shift on Saturday'],['Tommy Champagne','Totally 80’s on Sunday'],['Gaz B','Sing Along Sunday'],['Captain Chaos','What Could Possibly Go Wrong on Thursday'],['DJ Alex','DJ']].map(c=>`<li><strong>${c[0]}</strong><span>${c[1]}</span></li>`).join('');
+const nav=$('nav'),tog=o=>{nav.classList.toggle('open',o);$('menu').setAttribute('aria-expanded',nav.classList.contains('open'))};
+$('menu').onclick=()=>tog();nav.onclick=()=>tog(false);
+$('rf').onsubmit=e=>{e.preventDefault();const m=`Hi, it's ${$('rq-name').value.trim()} in ${$('rq-place').value.trim()}. ${$('rq-song').value.trim()}`;$('msg').textContent=m;$('sms').href='sms:+447441123023?&body='+encodeURIComponent(m);$('st').textContent='Nothing is sent until you send the text to 07441 123 023.';$('out').hidden=false};
+$('copy').onclick=()=>navigator.clipboard.writeText($('msg').textContent).then(()=>$('st').textContent='Copied. Text it to 07441 123 023.',()=>$('st').textContent='Copy was blocked. Press and hold the message to copy it.');
+if(STREAM){const au=new Audio(),bs=[...document.querySelectorAll('[data-play]')],t=bs.map(b=>b.textContent),set=p=>bs.forEach((b,i)=>b.textContent=p?'Stop':t[i]);au.onplaying=()=>set(true);au.onpause=()=>set(false);
+bs.forEach(b=>b.onclick=e=>{e.preventDefault();if(!au.paused){au.pause();au.removeAttribute('src')}else{au.src=STREAM;au.play().catch(()=>{set(false);location.href=b.href})}})}
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
